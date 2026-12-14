@@ -22,3 +22,5 @@ information) -> `cxr_gaze_lead_band.py`, `cxr_gaze_figures.py` (figures).
 
 Splits: a REFLACX reading is development iff int(sha1(subject_id), 16) % 5 == 0; the inner selection split of the
 fit patients is int(sha1(subject_id + ":s2inner"), 16) % 10 == 0. Bootstrap: 2,000 patient resamples, seed 20261123.
+
+License: MIT (see `LICENSE`). The data are not covered by this licence; they remain under their PhysioNet licences.
