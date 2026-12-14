@@ -1,0 +1,74 @@
+{
+ "lexicon": {
+  "note": "regex on the lower-cased word -> REFLACX labels (phase 1-2 and phase 3 names); a word matches an ellipse if any of its labels is True in that ellipse",
+  "atelecta": [
+   "Atelectasis"
+  ],
+  "consolidat": [
+   "Consolidation"
+  ],
+  "effusion": [
+   "Pleural effusion",
+   "Pleural abnormality"
+  ],
+  "pleural": [
+   "Pleural effusion",
+   "Pleural thickening",
+   "Pleural abnormality"
+  ],
+  "edema": [
+   "Pulmonary edema"
+  ],
+  "cardiomegaly|cardiac|heart": [
+   "Enlarged cardiac silhouette"
+  ],
+  "pneumothora": [
+   "Pneumothorax"
+  ],
+  "nodul": [
+   "Nodule",
+   "Lung nodule or mass"
+  ],
+  "mass": [
+   "Mass",
+   "Lung nodule or mass"
+  ],
+  "ground|glass": [
+   "Groundglass opacity"
+  ],
+  "opacit": [
+   "Consolidation",
+   "Atelectasis",
+   "Groundglass opacity",
+   "Pulmonary edema",
+   "Lung nodule or mass",
+   "Mass",
+   "Nodule"
+  ],
+  "emphysem|hyperinfla|hyperexpan": [
+   "Emphysema",
+   "High lung volume / emphysema"
+  ],
+  "fibro|interstitial|reticul": [
+   "Fibrosis",
+   "Interstitial lung disease"
+  ],
+  "fractur": [
+   "Fracture",
+   "Acute fracture"
+  ],
+  "bronch|airway": [
+   "Airway wall thickening"
+  ],
+  "mediastin": [
+   "Wide mediastinum",
+   "Abnormal mediastinal contour"
+  ],
+  "hil": [
+   "Enlarged hilum"
+  ],
+  "hernia": [
+   "Hiatal hernia"
+  ]
+ }
+}

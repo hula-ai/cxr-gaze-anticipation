@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "model_id": "facebook/dinov2-small",
+  "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "model_url": "https://huggingface.co/facebook/dinov2-small/tree/ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "published_checkpoint_sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+  "published_checkpoint_size_bytes": 88249960,
+  "license": "Apache-2.0",
+  "upstream_source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "upstream_license_url": "https://github.com/facebookresearch/dinov2/blob/7764ea0f912e53c92e82eb78a2a1631e92725fc8/LICENSE",
+  "backend": {
+    "package": "transformers",
+    "version": "4.45.0",
+    "class": "transformers.Dinov2Model",
+    "source_url": "https://github.com/huggingface/transformers/blob/v4.45.0/src/transformers/models/dinov2/modeling_dinov2.py",
+    "modeling_dinov2_sha256": "890b8c4ef922d2da3c440bc9e4eb8146009f04ea2d8de5df5f467e9033fc0a41"
+  },
+  "files_sha256": {
+    "config.json": "1809f83e3bdb1609a501a610ad4a742f4fd8ae44d72ca4aa0df52d1f2ac8628d",
+    "model.safetensors": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+    "preprocessor_config.json": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828",
+    "MODEL_CARD.md": "4c20dca454a8e5c670e8de5c7e6040f512aeca5438516f7623eedc4e3b00599c",
+    "LICENSE": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7"
+  },
+  "notes": [
+    "Weights are the pinned Facebook-namespace Transformers conversion; the model card states it was written by Hugging Face, not the DINOv2 authors.",
+    "Load only local safetensors with strict state-dict matching; do not execute remote repository code.",
+    "The upstream DINOv2 source revision records provenance/license only; runtime code is the separately pinned Transformers implementation.",
+    "Full-viewport preprocessing intentionally replaces the released center-crop classification preprocessing and has its own runtime hash. Input resolution remains a benchmark choice, not a completed P2 gate."
+  ]
+}

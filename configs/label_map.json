@@ -1,0 +1,69 @@
+{
+ "map": {
+  "atelecta": [
+   "Atelectasis"
+  ],
+  "consolidat": [
+   "Consolidation"
+  ],
+  "effusion": [
+   "Pleural effusion",
+   "Pleural abnormality"
+  ],
+  "pleural": [
+   "Pleural effusion",
+   "Pleural thickening",
+   "Pleural abnormality"
+  ],
+  "edema": [
+   "Pulmonary edema"
+  ],
+  "cardiomegaly|cardiac|heart": [
+   "Enlarged cardiac silhouette"
+  ],
+  "pneumothora": [
+   "Pneumothorax"
+  ],
+  "nodul": [
+   "Nodule",
+   "Mass",
+   "Lung nodule or mass"
+  ],
+  "ground|glass": [
+   "Groundglass opacity"
+  ],
+  "opacit": [
+   "Atelectasis",
+   "Consolidation",
+   "Groundglass opacity",
+   "Pulmonary edema",
+   "Mass",
+   "Nodule",
+   "Fibrosis",
+   "Lung nodule or mass",
+   "Interstitial lung disease"
+  ],
+  "emphysem|hyperinfla|hyperexpan": [
+   "Emphysema",
+   "High lung volume / emphysema"
+  ],
+  "fibro|interstitial|reticul": [
+   "Fibrosis",
+   "Interstitial lung disease"
+  ],
+  "fractur": [
+   "Fracture",
+   "Acute fracture"
+  ],
+  "bronch|airway": [
+   "Airway wall thickening"
+  ],
+  "mediastin": [
+   "Wide mediastinum",
+   "Abnormal mediastinal contour"
+  ],
+  "hil": [
+   "Enlarged hilum"
+  ]
+ }
+}
